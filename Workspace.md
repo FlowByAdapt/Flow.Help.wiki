@@ -1,6 +1,6 @@
 <a id="top"></a>
 
-<p align="right">
+<p align="left">
   <sub>🔎 <strong>Search this page:</strong> Press <strong>Ctrl + F</strong> and type a keyword.</sub>
 </p>
 
