@@ -3,6 +3,8 @@
 > 🔎 **Looking for something specific?**  
 > Press **Ctrl + F** and type a keyword to search this page.
 
+<br>
+
 Project Information allows important project metadata to be reviewed and
 maintained as part of the Project Setup workflow.
 
