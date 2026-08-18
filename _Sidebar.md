@@ -18,10 +18,11 @@
 
 [Visibility Manager](Visibility-Manager)  
 [Content Browser](Content-Browser)  
-[Revit Upgrade](Revit-Upgrade)  
-[Drafting View Extractor](Drafting-View-Extractor)  
+[Parameter Manager](Parameter-Manager)  
 [Type Catalogue Manager](Type-Catalogue-Manager)  
-[Preview Generator](Preview-Generator)
+[Preview Generator](Preview-Generator)  
+[Revit Upgrade](Revit-Upgrade)  
+[Drafting View Extractor](Drafting-View-Extractor)
 
 ### Model
 
