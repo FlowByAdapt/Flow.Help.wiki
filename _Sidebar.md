@@ -10,7 +10,7 @@
 
 ### Workspace
 
-Workspace  
+[Workspace](Workspace)
 Flow Hub  
 Command Palette
 
