@@ -20,7 +20,8 @@
 [Content Browser](Content-Browser)  
 [Revit Upgrade](Revit-Upgrade)  
 [Drafting View Extractor](Drafting-View-Extractor)  
-[Type Catalogue Manager](Type-Catalogue-Manager)
+[Type Catalogue Manager](Type-Catalogue-Manager)  
+[Preview Generator](Preview-Generator)
 
 ### Model
 
