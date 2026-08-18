@@ -1,33 +1,71 @@
-**Project Setup** provides a guided workflow for creating new Revit projects and reviewing the setup of existing projects.
+<a id="top"></a>
 
-The tool brings project configuration tasks together into one coordinated workflow so important setup requirements can be reviewed and completed consistently.
+# Project Setup
+
+**Project Setup** provides a guided workflow for creating new Revit
+projects and reviewing or completing the setup of existing projects.
+
+It brings project configuration tasks together into one coordinated
+workflow so that office standards can be applied consistently.
 
 ---
 
-## Opening Project Setup
+## Open Project Setup
 
-On the Revit ribbon, go to:
+On the Revit ribbon:
 
 **Flow → Project → Setup**
 
 ---
 
-## New Projects
+## What do you want to do?
 
-Project Setup can create a new Revit project using an approved Flow project profile and the appropriate Revit template for the current Revit version.
+### 🆕 Create a New Project
 
-Project information and project-specific settings can then be completed as part of the setup workflow.
+Create a project using an approved Flow project profile and the
+correct template for your version of Revit.
 
----
-
-## Current Projects
-
-For an existing project, Project Setup can inspect the current model and identify setup items that are complete, incomplete, or require attention.
-
-Available setup tasks are presented through a guided workflow.
+➡️ **[Creating a New Project](Project-Setup-New-Projects)**
 
 ---
 
-## Getting Help
+### 🔍 Review a Current Project
 
-Hover over **Setup** on the Flow ribbon and press **F1** to return directly to this page.
+Inspect an existing project and identify setup items that are
+complete, incomplete, or require attention.
+
+➡️ **[Reviewing a Current Project](Project-Setup-Current-Projects)**
+
+---
+
+## Setup Areas
+
+Project Setup brings several project configuration tasks together.
+
+| Setup area | What it controls |
+|---|---|
+| **Project Information** | Project number, client, address and other project metadata |
+| **Worksets** | Checks and creates the required office-standard worksets |
+| **Project Folders** | Checks and provisions the required project folder structure |
+| **Templates / Profiles** | Controls the appropriate starting configuration for new projects |
+
+### Detailed Help
+
+- [Project Information](Project-Setup-Project-Information)
+- [Worksets](Project-Setup-Worksets)
+- [Project Folders](Project-Setup-Folders)
+
+---
+
+## Need Help?
+
+See **[Project Setup Troubleshooting](Project-Setup-Troubleshooting)**.
+
+Press **F1** while hovering over **Setup** on the Flow ribbon to
+return to this page.
+
+---
+
+<div align="right">
+  <a href="#top">🔝 Back to top</a>
+</div>
