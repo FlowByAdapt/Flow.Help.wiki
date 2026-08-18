@@ -8,8 +8,6 @@
 
 # Flow Help
 
-# Flow Help
-
 Welcome to the user guide for **Flow**, a suite of Revit tools developed to streamline and standardise everyday architectural workflows.
 
 This Wiki provides guidance on using the tools available through the **Flow** ribbon in Autodesk Revit.
