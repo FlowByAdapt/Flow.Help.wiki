@@ -1,10 +1,10 @@
 <a id="top"></a>
-
-<p align="left">
+<div align="left" style="margin:0; padding:0;">
   <img src="https://raw.githubusercontent.com/wiki/FlowByAdapt/Flow.Help/assets/logo-FlowByAdapt.png"
        alt="Flow by Adapt"
-       width="750">
-</p>
+       width="750"
+       style="display:block; margin:0; padding:0;">
+</div>
 
 # Flow Help
 
