@@ -12,7 +12,7 @@
 
 [Workspace](Workspace)  
 [Flow Hub](Flow-Hub)  
-Command Palette
+[Command Palette](Command-Palette)
 
 ### Content
 
