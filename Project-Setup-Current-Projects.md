@@ -79,6 +79,7 @@ Revit project and associated project resources.
 
 - [Project Setup](Project-Setup)
 - [Creating a New Project](Project-Setup-New-Projects)
+- [Reviewing a Current Project](Project-Setup-Current-Projects)
 - [Project Information](Project-Setup-Project-Information)
 - [Worksets](Project-Setup-Worksets)
 - [Project Folders](Project-Setup-Project-Folders)
