@@ -27,7 +27,7 @@
 ### Model
 
 [Openings Manager](Openings-Manager)  
-[Keynote Manager](Keynote-Manage)  
+[Keynote Manager](Keynote-Manager)  
 [Risk Matrix](Risk-Matrix)  
 [Model Health](Model-Health)  
 [Pattern Manager](Pattern-Manager)  
