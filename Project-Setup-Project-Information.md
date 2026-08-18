@@ -1,6 +1,6 @@
 <a id="top"></a>
 
-# Project Setup — Project Information
+## Project Setup — Project Information
 
 Project Information allows important project metadata to be reviewed and
 maintained as part of the Project Setup workflow.
