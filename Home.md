@@ -1,4 +1,5 @@
 <a id="top"></a>
+
 <div align="left" style="margin:0; padding:0;">
   <img src="https://raw.githubusercontent.com/wiki/FlowByAdapt/Flow.Help/assets/logo-FlowByAdapt.png"
        alt="Flow by Adapt"
@@ -14,14 +15,28 @@ This Wiki provides guidance on using the tools available through the **Flow** ri
 
 ---
 
-## 🏗️ Project
+<h2>
+  <img src="https://raw.githubusercontent.com/wiki/FlowByAdapt/Flow.Help/assets/categories/project_icon.png"
+       width="40"
+       height="40"
+       valign="middle"
+       alt="Project">
+  &nbsp;Project
+</h2>
 
 ### Project Setup
 Create and configure new Revit projects using standard project profiles, templates and project information.
 
 ---
 
-## 🖥️ Workspace
+<h2>
+  <img src="https://raw.githubusercontent.com/wiki/FlowByAdapt/Flow.Help/assets/categories/workspace_icon.png"
+       width="40"
+       height="40"
+       valign="middle"
+       alt="Workspace">
+  &nbsp;Workspace
+</h2>
 
 ### Workspace
 Save, restore and recover Revit workspace layouts across different monitor configurations.
@@ -34,7 +49,14 @@ Quickly find and launch Flow commands.
 
 ---
 
-## 📚 Content
+<h2>
+  <img src="https://raw.githubusercontent.com/wiki/FlowByAdapt/Flow.Help/assets/categories/content_icon.png"
+       width="40"
+       height="40"
+       valign="middle"
+       alt="Content">
+  &nbsp;Content
+</h2>
 
 ### Visibility Manager
 Review and control common project and active-view visibility settings.
@@ -53,7 +75,14 @@ Manage, review and maintain Revit type catalogue files.
 
 ---
 
-## 🧩 Model
+<h2>
+  <img src="https://raw.githubusercontent.com/wiki/FlowByAdapt/Flow.Help/assets/categories/model_icon.png"
+       width="40"
+       height="40"
+       valign="middle"
+       alt="Model">
+  &nbsp;Model
+</h2>
 
 ### Openings Manager
 Manage and coordinate project windows, doors and curtain-wall openings.
@@ -81,4 +110,4 @@ Hover over a Flow ribbon command for a quick description of the tool.
 
 Where available, press **F1** while a Flow command is highlighted to open the relevant section of this guide.
 
-  <a href="#top">🔝 Back to top</a>
+<a href="#top">🔝 Back to top</a>
