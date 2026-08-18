@@ -1,6 +1,6 @@
 <a id="top"></a>
 
-# Project Setup — Creating a New Project
+# Creating a New Project
 
 Project Setup provides a guided workflow for creating a new Revit project
 using the appropriate Flow project standards.
