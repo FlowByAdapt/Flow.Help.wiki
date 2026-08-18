@@ -1,7 +1,5 @@
 <a id="top"></a>
 
-## Project Setup — Worksets
-
 The Worksets section checks the worksets in the current Revit project
 against the worksets expected by Flow.
 
