@@ -3,7 +3,7 @@
 <p align="left">
   <img src="https://raw.githubusercontent.com/wiki/FlowByAdapt/Flow.Help/assets/logo-FlowByAdapt.png"
        alt="Flow by Adapt"
-       width="550">
+       width="750">
 </p>
 
 # Flow Help
