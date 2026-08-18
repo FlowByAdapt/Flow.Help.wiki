@@ -1,9 +1,7 @@
 <a id="top"></a>
 
-<p align="left">
-  <sub>🔎 <strong>Looking for something specific?</strong><br>
-  Press <strong>Ctrl + F</strong> and type a keyword to search this page.</sub>
-</p>
+> 🔎 **Looking for something specific?**  
+> Press **Ctrl + F** and type a keyword to search this page.
 
 <br>
 
