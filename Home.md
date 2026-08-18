@@ -1,3 +1,11 @@
+<a id="top"></a>
+
+<p align="left">
+  <img src="assets/logo-FlowByAdapt.png"
+       alt="Flow by Adapt"
+       width="350">
+</p>
+
 # Flow Help
 
 Welcome to the user guide for **Flow**, a suite of Revit tools developed to streamline and standardise everyday architectural workflows.
@@ -6,14 +14,14 @@ This Wiki provides guidance on using the tools available through the **Flow** ri
 
 ---
 
-## Project
+## 🏗️ Project
 
 ### Project Setup
 Create and configure new Revit projects using standard project profiles, templates and project information.
 
 ---
 
-## Workspace
+## 🖥️ Workspace
 
 ### Workspace
 Save, restore and recover Revit workspace layouts across different monitor configurations.
@@ -26,7 +34,7 @@ Quickly find and launch Flow commands.
 
 ---
 
-## Content
+## 📚 Content
 
 ### Visibility Manager
 Review and control common project and active-view visibility settings.
@@ -45,7 +53,7 @@ Manage, review and maintain Revit type catalogue files.
 
 ---
 
-## Model
+## 🧩 Model
 
 ### Openings Manager
 Manage and coordinate project windows, doors and curtain-wall openings.
@@ -72,3 +80,5 @@ Generate area boundaries and areas from building envelope geometry.
 Hover over a Flow ribbon command for a quick description of the tool.
 
 Where available, press **F1** while a Flow command is highlighted to open the relevant section of this guide.
+
+  <a href="#top">🔝 Back to top</a>
