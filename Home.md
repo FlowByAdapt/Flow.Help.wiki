@@ -1,10 +1,12 @@
 <a id="top"></a>
 
 <p align="left">
-  <img src="https://github.com/FlowByAdapt/Flow.Help/wiki/assets/logo-FlowByAdapt.png"
+  <img src="https://raw.githubusercontent.com/wiki/FlowByAdapt/Flow.Help/assets/logo-FlowByAdapt.png"
        alt="Flow by Adapt"
        width="350">
 </p>
+
+# Flow Help
 
 # Flow Help
 
