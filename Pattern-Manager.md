@@ -38,11 +38,22 @@ Additional workflows are available for generating patterns from geometry.
 
 ## Acknowledgements
 
-Pattern Manager was inspired in part by pattern creation and management
-workflows available through the pyRevit project.
+Pattern Manager has been influenced by tools and workflows from the
+Revit development community, particularly the pyRevit project.
 
-Flow's implementation has been independently developed for the Flow platform
-and adapted to suit ADa's Revit standards and workflows.
+### Pattern Creation
+
+Pattern creation and generation workflows were inspired in part by
+functionality available through pyRevit and have been developed further
+as part of the Flow Pattern Manager.
+
+### Merge Filled Regions
+
+The **Merge Filled Regions** functionality is Flow's implementation of
+the Merge Filled Regions workflow available in pyRevit.
+
+It has been integrated into Pattern Manager alongside Flow's other
+filled-region and pattern-management tools.
 
 [pyRevit](https://github.com/pyrevitlabs/pyRevit)
 
