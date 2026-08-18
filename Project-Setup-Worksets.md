@@ -1,34 +1,84 @@
-# Project Setup — Worksets
+<a id="top"></a>
 
-Project Setup can inspect the current project's worksets against
-the Flow office standard.
+## Project Setup — Worksets
 
-## Inspection
+The Worksets section checks the worksets in the current Revit project
+against the worksets expected by Flow.
 
-When the project is inspected, Flow compares the worksets in the
-current model with the required project configuration.
+This helps ensure that workshared projects use a consistent office-standard
+workset structure.
 
-Each required workset is reported as:
+---
 
-- Complete
-- Requires attention
-- Missing
+## Workset Inspection
+
+Open:
+
+**Flow → Project → Setup**
+
+Open the **Worksets** section.
+
+Flow inspects the worksets currently present in the Revit project.
+
+---
+
+## Inspection Results
+
+The inspection identifies whether the expected worksets are already present.
+
+Existing worksets that satisfy the expected configuration are reported as
+complete.
+
+Missing worksets are identified for review.
+
+---
 
 ## Creating Missing Worksets
 
-[SCREENSHOT]
+Where required, Project Setup can create missing office-standard worksets.
 
-Select the worksets that should be created and apply the changes.
+Review the inspection results before applying the changes.
 
-Flow only creates the selected missing worksets.
+Flow creates the required worksets through the Project Setup workflow.
 
-## What Flow Does Not Change
+---
 
-Existing worksets are not deleted or renamed automatically.
+## Existing Worksets
+
+Project Setup is intended to help establish the required workset structure
+without unnecessarily changing existing project content.
+
+Existing project worksets should therefore be reviewed before making
+structural changes to a live project.
+
+---
+
+## Non-Workshared Projects
+
+Workset configuration only applies where the current project supports
+worksharing.
+
+If the project is not workshared, workset setup cannot be completed until
+worksharing is enabled.
+
+---
+
+## Refreshing the Results
+
+After changes have been made, refresh the Project Setup inspection to
+confirm the resulting workset configuration.
+
+---
 
 ## Related Help
 
-← [Project Setup](Project-Setup)
+- [Project Setup](Project-Setup)
+- [Reviewing a Current Project](Project-Setup-Current-Projects)
+- [Project Information](Project-Setup-Project-Information)
+- [Project Folders](Project-Setup-Project-Folders)
 
-[Project Information](Project-Setup-Project-Information)  
-[Project Folders](Project-Setup-Folders)
+---
+
+<div align="right">
+  <a href="#top">🔝 Back to top</a>
+</div>
