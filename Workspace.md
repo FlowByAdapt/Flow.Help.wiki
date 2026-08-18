@@ -1,9 +1,8 @@
 <a id="top"></a>
 
-<div align="right">
-  🔎 <strong>Looking for something specific?</strong><br>
-  <small>Press <strong>Ctrl + F</strong> and type a keyword to search this page.</small>
-</div>
+<p align="right">
+  <sub>🔎 <strong>Search this page:</strong> Press <strong>Ctrl + F</strong> and type a keyword.</sub>
+</p>
 
 **Workspace** provides tools for managing and recovering the Revit working environment.
 
