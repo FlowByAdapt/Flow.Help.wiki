@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="left">
-  <img src="assets/logo-FlowByAdapt.png"
+  <img src="https://github.com/FlowByAdapt/Flow.Help/wiki/assets/logo-FlowByAdapt.png"
        alt="Flow by Adapt"
        width="350">
 </p>
