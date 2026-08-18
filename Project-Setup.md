@@ -1,7 +1,5 @@
 <a id="top"></a>
 
-# Project Setup
-
 **Project Setup** provides a guided workflow for creating new Revit
 projects and reviewing or completing the setup of existing projects.
 
