@@ -50,6 +50,34 @@ Active View controls affect the currently active Revit view.
 
 ---
 
+## Acknowledgements
+
+Visibility Manager brings together a number of visibility and interface
+controls into a unified Flow workflow.
+
+Some individual features were inspired by tools and concepts from the
+wider Revit development community.
+
+### Section Box
+
+The Section Box visibility control was inspired by functionality available
+through pyRevit.
+
+Flow's implementation has been independently developed as part of
+Visibility Manager.
+
+### Document Tab Colour
+
+The Document Tab Colour controls were inspired by tab colouring functionality
+available through pyRevit.
+
+Flow's implementation has been independently developed and integrated into
+the Flow visibility and workspace system.
+
+[pyRevit](https://github.com/pyrevitlabs/pyRevit)
+
+---
+
 ## Need More Help?
 
 This page is the contextual help page for **Flow Visibility Manager**.
