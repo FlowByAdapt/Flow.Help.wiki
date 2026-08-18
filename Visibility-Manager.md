@@ -1,5 +1,3 @@
-# Visibility Manager
-
 The **Visibility Manager** provides a central location for controlling common project-wide and active-view visibility settings in Revit.
 
 It brings frequently used visibility controls together so they can be reviewed and changed without navigating through multiple Revit dialogs.
