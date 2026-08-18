@@ -11,7 +11,7 @@
 ### Workspace
 
 [Workspace](Workspace)  
-Flow Hub  
+[Flow Hub](Flow-Hub)  
 Command Palette
 
 ### Content
