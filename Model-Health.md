@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 **Model Health** reviews common Revit model-quality issues from one coordinated interface.
 
 It is intended to make regular model checking faster and make identified issues easier to locate and resolve.
@@ -31,3 +33,9 @@ Where supported, affected Revit elements can be selected, located or isolated di
 ## Getting Help
 
 Hover over **Health** on the Flow ribbon and press **F1** to return directly to this page.
+
+---
+
+<div align="right">
+  <a href="#top">🔝 Back to top</a>
+</div>

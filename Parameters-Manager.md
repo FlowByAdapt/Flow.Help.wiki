@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 Parameter Manager provides a central interface for reviewing and managing parameters within Revit.
 
 It is designed to make common parameter-management tasks easier to understand and perform without relying on multiple Revit dialogs.
@@ -53,3 +55,9 @@ Further documentation covering individual operations and workflows will be added
 ## Need More Help?
 
 Press **F1** while hovering over the **Parameter Manager** ribbon command to open this help page.
+
+---
+
+<div align="right">
+  <a href="#top">🔝 Back to top</a>
+</div>

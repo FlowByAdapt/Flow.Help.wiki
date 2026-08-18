@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 The **Area Envelope** tool creates Revit Area Boundaries and Areas from building-envelope geometry.
 
 It is intended to simplify the creation of coordinated building-area views from exterior wall geometry.
@@ -31,3 +33,9 @@ Flow generates the corresponding Area Boundary geometry within the appropriate A
 ## Getting Help
 
 Hover over **Areas** on the Flow ribbon and press **F1** to return directly to this page.
+
+---
+
+<div align="right">
+  <a href="#top">🔝 Back to top</a>
+</div>

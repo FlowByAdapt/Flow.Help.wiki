@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 The **Risk Matrix** supports external moisture risk assessment workflows within Revit.
 
 It provides tools for identifying building faces, applying risk information and producing coordinated model-based documentation.
@@ -37,3 +39,9 @@ Risk Matrix information can be used to support schedules, tags, coloured model v
 ## Getting Help
 
 Hover over **Risk** on the Flow ribbon and press **F1** to return directly to this page.
+
+---
+
+<div align="right">
+  <a href="#top">🔝 Back to top</a>
+</div>

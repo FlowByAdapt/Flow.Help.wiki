@@ -1,3 +1,6 @@
+<a id="top"></a>
+
+
 The **Content Browser** provides a central location for browsing, searching and loading approved Revit content.
 
 It is intended to make standard office content easier to find and use consistently.
@@ -31,3 +34,9 @@ Additional tools may also be available for maintaining or reloading existing pro
 ## Getting Help
 
 Hover over **Browser** on the Flow ribbon and press **F1** to return directly to this page.
+
+---
+
+<div align="right">
+  <a href="#top">🔝 Back to top</a>
+</div>

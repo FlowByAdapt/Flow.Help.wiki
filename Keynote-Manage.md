@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 The **Keynote Manager** provides a coordinated interface for creating, reviewing and maintaining Revit keynote files.
 
 It allows project keynote information to be managed without manually editing the keynote text file.
@@ -31,3 +33,9 @@ Tools are also available for creating and maintaining project-specific keynote i
 ## Getting Help
 
 Hover over **Keynotes** on the Flow ribbon and press **F1** to return directly to this page.
+
+---
+
+<div align="right">
+  <a href="#top">🔝 Back to top</a>
+</div>

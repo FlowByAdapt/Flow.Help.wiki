@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 **Revit Upgrade** provides tools for batch upgrading Revit content to a newer Revit version.
 
 It is intended for controlled upgrading of libraries and groups of Revit files without opening and saving every file manually.
@@ -31,3 +33,9 @@ Always review the results before replacing existing library content.
 ## Getting Help
 
 Hover over **Upgrade** on the Flow ribbon and press **F1** to return directly to this page.
+
+---
+
+<div align="right">
+  <a href="#top">🔝 Back to top</a>
+</div>

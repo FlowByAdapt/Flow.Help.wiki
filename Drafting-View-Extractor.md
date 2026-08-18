@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 The **Drafting View Extractor** extracts drafting views from Revit container files into a centrally managed location.
 
 This allows reusable drafting content to be maintained independently of the projects or library files in which it was originally created.
@@ -25,3 +27,9 @@ Choose the views to be extracted and complete the extraction process.
 ## Getting Help
 
 Hover over **Drafting** on the Flow ribbon and press **F1** to return directly to this page.
+
+---
+
+<div align="right">
+  <a href="#top">🔝 Back to top</a>
+</div>

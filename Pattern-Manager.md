@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 The **Pattern Manager** provides tools for browsing, creating, editing and managing Revit fill patterns.
 
 It supports both shared pattern-library content and patterns already present within the current Revit project.
@@ -63,3 +65,9 @@ filled-region and pattern-management tools.
 
 Hover over **Patterns** on the Flow ribbon and press **F1** to return directly
 to this page.
+
+---
+
+<div align="right">
+  <a href="#top">🔝 Back to top</a>
+</div>

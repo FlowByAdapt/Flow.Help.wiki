@@ -1,3 +1,8 @@
+<a id="top"></a>
+
+> 🔎 **Looking for something specific?**  
+> Press **Ctrl + F** and type a keyword to search this page.
+
 The **Visibility Manager** provides a central location for controlling common project-wide and active-view visibility settings in Revit.
 
 It brings frequently used visibility controls together so they can be reviewed and changed without navigating through multiple Revit dialogs.
@@ -83,3 +88,9 @@ the Flow visibility and workspace system.
 This page is the contextual help page for **Flow Visibility Manager**.
 
 From Revit, hover over the **Visibility** ribbon command and press **F1** to return directly to this page.
+
+---
+
+<div align="right">
+  <a href="#top">🔝 Back to top</a>
+</div>

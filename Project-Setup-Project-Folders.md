@@ -1,5 +1,8 @@
 <a id="top"></a>
 
+> 🔎 **Looking for something specific?**  
+> Press **Ctrl + F** and type a keyword to search this page.
+
 The Project Folders section checks and creates the standard folder
 structures required for a Flow project.
 

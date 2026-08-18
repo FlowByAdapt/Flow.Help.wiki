@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 The **Openings Manager** provides tools for reviewing and managing windows, doors and curtain-wall openings within a Revit project.
 
 It supports coordinated marking, checking and documentation workflows.
@@ -35,3 +37,9 @@ Additional workflows are available for generating or maintaining opening-related
 ## Getting Help
 
 Hover over **Openings** on the Flow ribbon and press **F1** to return directly to this page.
+
+---
+
+<div align="right">
+  <a href="#top">🔝 Back to top</a>
+</div>
