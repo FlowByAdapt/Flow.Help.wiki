@@ -36,6 +36,19 @@ Additional workflows are available for generating patterns from geometry.
 
 ---
 
+## Acknowledgements
+
+Pattern Manager was inspired in part by pattern creation and management
+workflows available through the pyRevit project.
+
+Flow's implementation has been independently developed for the Flow platform
+and adapted to suit ADa's Revit standards and workflows.
+
+[pyRevit](https://github.com/pyrevitlabs/pyRevit)
+
+---
+
 ## Getting Help
 
-Hover over **Patterns** on the Flow ribbon and press **F1** to return directly to this page.
+Hover over **Patterns** on the Flow ribbon and press **F1** to return directly
+to this page.
