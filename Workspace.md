@@ -1,35 +1,84 @@
-**Workspace** provides tools for managing and recovering the Revit working environment.
+<a id="top"></a>
 
-It is designed to make it easier to work across different monitor configurations and recover windows or palettes that are no longer visible.
+## Project Setup — Worksets
 
----
+The Worksets section checks the worksets in the current Revit project
+against the worksets expected by Flow.
 
-## Opening Workspace
-
-On the Revit ribbon, go to:
-
-**Flow → Workspace → Workspace**
+This helps ensure that workshared projects use a consistent office-standard
+workset structure.
 
 ---
 
-## Saved Workspaces
+## Workset Inspection
 
-Workspace layouts can be saved for different working environments and restored when the same monitor configuration is available.
+Open:
 
-Typical layouts may include:
+**Flow → Project → Setup**
 
-- Office multi-monitor setups
-- Home working setups
-- Laptop-only setups
+Open the **Worksets** section.
 
----
-
-## Recover Windows
-
-Use **Recover Windows** when a Revit or Flow window has opened outside the visible desktop area.
+Flow inspects the worksets currently present in the Revit project.
 
 ---
 
-## Getting Help
+## Inspection Results
 
-Hover over **Workspace** on the Flow ribbon and press **F1** to return directly to this page.
+The inspection identifies whether the expected worksets are already present.
+
+Existing worksets that satisfy the expected configuration are reported as
+complete.
+
+Missing worksets are identified for review.
+
+---
+
+## Creating Missing Worksets
+
+Where required, Project Setup can create missing office-standard worksets.
+
+Review the inspection results before applying the changes.
+
+Flow creates the required worksets through the Project Setup workflow.
+
+---
+
+## Existing Worksets
+
+Project Setup is intended to help establish the required workset structure
+without unnecessarily changing existing project content.
+
+Existing project worksets should therefore be reviewed before making
+structural changes to a live project.
+
+---
+
+## Non-Workshared Projects
+
+Workset configuration only applies where the current project supports
+worksharing.
+
+If the project is not workshared, workset setup cannot be completed until
+worksharing is enabled.
+
+---
+
+## Refreshing the Results
+
+After changes have been made, refresh the Project Setup inspection to
+confirm the resulting workset configuration.
+
+---
+
+## Related Help
+
+- [Project Setup](Project-Setup)
+- [Reviewing a Current Project](Project-Setup-Current-Projects)
+- [Project Information](Project-Setup-Project-Information)
+- [Project Folders](Project-Setup-Project-Folders)
+
+---
+
+<div align="right">
+  <a href="#top">🔝 Back to top</a>
+</div>
