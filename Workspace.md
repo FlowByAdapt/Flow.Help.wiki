@@ -1,3 +1,8 @@
+<a id="top"></a>
+
+> 🔎 **Looking for something specific?**  
+> Press **Ctrl + F** and type a keyword to search this page.
+
 **Workspace** provides tools for managing and recovering the Revit working environment.
 
 It is designed to make it easier to work across different monitor configurations and recover windows or palettes that are no longer visible.
@@ -33,3 +38,9 @@ Use **Recover Windows** when a Revit or Flow window has opened outside the visib
 ## Getting Help
 
 Hover over **Workspace** on the Flow ribbon and press **F1** to return directly to this page.
+
+---
+
+<div align="right">
+  <a href="#top">🔝 Back to top</a>
+</div>
