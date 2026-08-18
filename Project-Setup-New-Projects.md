@@ -3,8 +3,6 @@
 > 🔎 **Looking for something specific?**  
 > Press **Ctrl + F** and type a keyword to search this page.
 
-
-
 Project Setup provides a guided workflow for creating a new Revit project
 using the appropriate Flow project standards.
 
