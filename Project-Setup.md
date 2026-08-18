@@ -51,7 +51,7 @@ Project Setup brings several project configuration tasks together.
 
 - [Project Information](Project-Setup-Project-Information)
 - [Worksets](Project-Setup-Worksets)
-- [Project Folders](Project-Setup-Folders)
+- [Project Folders](Project-Setup-Project-Folders)
 
 ---
 
